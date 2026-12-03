@@ -75,7 +75,7 @@ cd mudrasetu
   ```
 - **Linux / macOS:**
   ```
-  python3.11 -m venv .venv
+  python3 -m venv .venv
   ```
 
 ### 3. Install Dependencies
